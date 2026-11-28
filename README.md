@@ -67,11 +67,11 @@ Our team compared Logistic Regression, K-Nearest Neighbors, and Gaussian Naive B
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/output/github-snake-dark.svg" />
+      srcset="https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/output/github-snake.svg" />
+      srcset="https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-snake.svg" />
     <img alt="Snake Animation"
-      src="https://raw.githubusercontent.com/RitvikRemesh/RitvikRemesh/output/github-snake.svg"
+      src="https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-snake.svg"
       width="100%" />
   </picture>
 </p>
