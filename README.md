@@ -64,7 +64,6 @@ Our team compared Logistic Regression, K-Nearest Neighbors, and Gaussian Naive B
 
 ## Contribution Activity
 
-## Contribution Activity
 
 <p align="center">
   <picture>
