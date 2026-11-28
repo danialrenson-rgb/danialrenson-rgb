@@ -63,13 +63,4 @@ Our team compared Logistic Regression, K-Nearest Neighbors, and Gaussian Naive B
 
 ## Contribution Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Animated snake moving through Danial NR’s GitHub contribution graph" src="https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-contribution-grid-snake.svg">
-</picture>
-
-## Connect
-
-[GitHub · @danialrenson-rgb](https://github.com/danialrenson-rgb)
-
-<!-- Add your real LinkedIn, portfolio, or public email links here. -->
+![Danial NR’s purple contribution snake](https://raw.githubusercontent.com/danialrenson-rgb/danialrenson-rgb/output/github-contribution-grid-snake-dark.svg)
