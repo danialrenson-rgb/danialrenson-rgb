@@ -3,7 +3,7 @@ name: Generate Snake Animation
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 * * * *"
   push:
     branches: [main]
     paths:
