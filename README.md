@@ -31,11 +31,6 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 ### Backend & Programming
 
 ![Python, FastAPI,php and Java](https://skillicons.dev/icons?i=python,fastapi,php,java)
-### Backend Development
-<img src="https://skillicons.dev/icons?i=python,fastapi,java" />
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase" />
 
 ### Machine Learning
 
