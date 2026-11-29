@@ -56,6 +56,10 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 | **Heart Disease Triage** | MCA Team 6 project that connects a trained heart disease classification model to a web app through a FastAPI backend. | Deployed academic prototype |
 | **Blockchain Certificate Verification** | Explores how digital fingerprints, university signatures, and a blockchain record can help verify academic certificates. | Academic project concept |
 | **hospital management** | 	Helps hospital staff register patients, schedule appointments, manage doctor availability, and keep track of patient records and bills. | deployed |
+| **Transportation website** | 	Helps users find routes, check schedules and fares, and book trips online. | deployed |
+| **Cable tv and network billing system** | 		Helps a cable TV and internet operator manage their customer list, record monthly payments for each service, and see who still has a balance due. | deployed |
+| **Clothing Brand Website** | 	Showcases the brand’s clothing collections and lets customers browse products, choose sizes and colors, and place orders online. | deployed |
+### Heart Disease Triage
 ### Heart Disease Triage
 
 Our team compared Logistic Regression, K-Nearest Neighbors, and Gaussian Naive Bayes. The deployed API uses a Random Forest pipeline. The frontend runs on Vercel and the backend runs on Render.
