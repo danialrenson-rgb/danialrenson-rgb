@@ -33,7 +33,7 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 ![Python, FastAPI,php and Java](https://skillicons.dev/icons?i=python,fastapi,php,java)
 
 ### Databases
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase" />
 
 ### Cloud and DevOps
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions" />
