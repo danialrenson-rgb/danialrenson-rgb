@@ -8,10 +8,14 @@
   <a href="https://github.com/danialrenson-rgb">
     <img src="https://img.shields.io/badge/GitHub-danialrenson--rgb-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
-  <a href="https://ml-training-heart.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Heart_Disease_Triage-2563EB?style=for-the-badge&logo=vercel" alt="Heart Disease Triage demo" />
-  </a>
-</p>
+ 
+<a href="https://www.linkedin.com/in/danialnr/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BNu57LW0BRpydKyd1BWIwQQ%3D%3D">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:ritvikremesh2002@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 ## About Me
 
