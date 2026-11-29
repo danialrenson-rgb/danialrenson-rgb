@@ -32,6 +32,12 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 
 ![Python, FastAPI,php and Java](https://skillicons.dev/icons?i=python,fastapi,php,java)
 
+### Databases
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+
+### Cloud and DevOps
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions" />
+
 ### Machine Learning
 
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
