@@ -12,8 +12,10 @@
 <a href="https://www.linkedin.com/in/danialnr/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BNu57LW0BRpydKyd1BWIwQQ%3D%3D">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-  <a href="mailto:danialrenson@gmail.com">danialrenson@gmail.com</a>
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=danialrenson%40gmail.com"
+   target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"
+       alt="Email Danial via Gmail">
 </a>
 
 ## About Me
