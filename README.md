@@ -59,15 +59,6 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 | **Transportation website** | 	Helps users find routes, check schedules and fares, and book trips online. | deployed |
 | **Cable tv and network billing system** | 		Helps a cable TV and internet operator manage their customer list, record monthly payments for each service, and see who still has a balance due. | deployed |
 | **Clothing Brand Website** | 	Showcases the brand’s clothing collections and lets customers browse products, choose sizes and colors, and place orders online. | deployed |
-### Heart Disease Triage
-
-Our team compared Logistic Regression, K-Nearest Neighbors, and Gaussian Naive Bayes. The deployed API uses a Random Forest pipeline. The frontend runs on Vercel and the backend runs on Render.
-
-[Source Code](https://github.com/danialrenson-rgb/ML-TRAINING-HEART) · [Live Demo](https://ml-training-heart.vercel.app/) · [API Docs](https://ml-training-heart.onrender.com/docs)
-
-### transportation
-
-[Live Demo](https://transportation-swart.vercel.app/)
 
 ## Achievements
 
