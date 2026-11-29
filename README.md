@@ -1,4 +1,4 @@
-<h1 align="center">Danial NR</h1>
+<h1 align="center">DANIAL NR</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=480&lines=MCA+Student;Machine+Learning+%26+Web+Development;From+Google+Colab+to+Cloud+Deployment" alt="MCA Student · Machine Learning and Web Development · Cloud Deployment" />
@@ -62,9 +62,11 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 
 ## Achievements
 
-- Built and deployed an end-to-end machine learning web app with **MCA Team 6**.
-- Evaluated classification models using **accuracy, precision, recall, and F1 score**.
+- Built and deployed an end-to-end machine learning web app 
 - Integrated a trained scikit-learn model with **FastAPI** and verified that the deployed API could load it.
+- Built four web projects across healthcare, transportation, billing, and fashion.
+- Developed a Cable TV and Internet Billing System for my father’s business to manage customers, record monthly payments, and track outstanding balances.
+- build a Heart Disease Prediction project. We trained and compared machine learning models in Google Colab and connected the prediction model to a web interface using FastAPI.
 
 ## GitHub Achievements
 
