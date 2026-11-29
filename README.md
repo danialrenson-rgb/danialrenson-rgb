@@ -26,7 +26,7 @@ I’m an **MCA student at LEAD College, Palakkad**, with a B.Sc. Computer Scienc
 
 ### Frontend Development
 
-![JavaScript, React, and Vite](https://skillicons.dev/icons?i=js,react,vite)
+![JavaScript, React,html,css,dart and Vite](https://skillicons.dev/icons?i=js,react,vite,html,css,dart)
 
 ### Backend & Programming
 
