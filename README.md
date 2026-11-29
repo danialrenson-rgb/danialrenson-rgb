@@ -1,7 +1,7 @@
 <h1 align="center">DANIAL NR</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=480&lines=MCA+Student;Machine+Learning+%26+Web+Development;From+Google+Colab+to+Cloud+Deployment" alt="MCA Student · Machine Learning and Web Development · Cloud Deployment · CEO of twelvecodes ·" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=480&lines=MCA+Student;Machine+Learning+%26+Web+Development;From+Google+Colab+to+Cloud+Deployment;CEO+of+twelvecodes";Cybersecurity+Enthusiast alt="MCA Student · Machine Learning and Web Development · Cloud Deployment · CEO of twelvecodes · Cybersecurity Enthusiast" />
 </p>
 
 <p align="center">
